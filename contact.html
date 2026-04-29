@@ -17,6 +17,15 @@
   </script>
   <!-- eigen geschreven css voor jouw html-bestand -->
   <link rel="stylesheet" href="css/style.css">
+  <!-- eigen js voor het formulier -->
+  <script src="js/script.js" defer></script>
+  <!-- LEAFLET -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+  integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="js/map.js" defer></script>
+
 </head>
 
 <body class="p-3">
@@ -40,7 +49,9 @@
               aria-expanded="false">Portfolio</a>
             <ul class="dropdown-menu">
               <li><a class="dropdown-item" href="portfolio.html">Alle projecten</a></li>
-              <li><a class="dropdown-item" href="project.html">Network Scanner</a></li>
+              <li><a class="dropdown-item" href="stemsysteem.html">Stemsysteem</a></li>
+              <li><a class="dropdown-item" href="powershell-ad.html">PowerShell AD</a></li>
+              <li><a class="dropdown-item" href="topdesign-netwerk.html">TopDesign Netwerk</a></li>
             </ul>
           </li>
           <li class="nav-item">
@@ -63,24 +74,24 @@
             </p>
           </article>
           <hr>
-          <form action="#" method="post">
+          <form name="contact" method="POST" data-netlify="true">
             <fieldset class="row g-3 mb-3 mt-3">
               <legend class="text-uppercase fs-6 fw-bolder">Gegevens</legend>
               <div class="col-md-6">
                 <label for="voornaam" class="form-label">Voornaam <span class="mint">*</span></label>
-                <input type="text" class="form-control" id="voornaam" required>
+                <input type="text" class="form-control" id="voornaam" name="voornaam" required>
               </div>
               <div class="col-md-6">
                 <label for="achternaam" class="form-label">Achternaam <span class="mint">*</span></label>
-                <input type="text" class="form-control" id="achternaam" required>
+                <input type="text" class="form-control" id="achternaam" name="achternaam" required>
               </div>
               <div class="col-12">
                 <label for="email" class="form-label">E-mail <span class="mint">*</span></label>
-                <input type="email" class="form-control" id="email" required>
+                <input type="email" class="form-control" id="email" name="email" required>
               </div>
               <div class="col-12">
                 <label for="bericht" class="form-label">Bericht <span class="mint">*</span></label>
-                <textarea class="form-control" id="bericht" rows="5" required></textarea>
+                <textarea class="form-control" id="bericht" name="bericht" rows="5" required></textarea>
               </div>
               <div class="col-12">
                 <button type="submit" class="btn btn-accent">Verstuur</button>
@@ -89,10 +100,7 @@
           </form>
           <article class="col-12 mt-4 mb-3">
             <h2 class="text-uppercase fs-6 fw-bolder">Waar vind je mij?</h2>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2498.8!2d4.4167!3d51.2194!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c3f6a539e5c9e7%3A0x8a2a40da486b6b8e!2sEllermanstraat%2C%202060%20Antwerpen!5e0!3m2!1snl!2sbe!4v1710000000000"
-              width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
-            </iframe>
+            <div id="map"></div>
             <p class="h6 small mt-2"><i class="bi bi-geo-alt mint"></i> Ellermanstraat, 2060 Antwerpen</p>
           </article>
         </section>
@@ -114,7 +122,7 @@
   </div>
 
   <footer class="container-fluid text-center p-4 mt-4">
-    <p class="fs-5">&copy; 2026 Alexander Williams</p>
+    <p class="h6 small">&copy; <span id="year"></span> Alexander Williams</p>
   </footer>
 </body>
 </html>

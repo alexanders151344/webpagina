@@ -83,3 +83,16 @@ footer {
 .mint {
     color: #64ffda;
 }
+#map {
+    height: 350px;
+    width: 100%;
+    border-radius: 5px;
+}
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+aside p {
+    word-break: break-all;
+}

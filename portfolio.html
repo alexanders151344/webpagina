@@ -17,6 +17,8 @@
   </script>
   <!-- eigen geschreven css voor jouw html-bestand -->
   <link rel="stylesheet" href="css/style.css">
+  <!-- eigen js -->
+  <script src="js/script.js" defer></script>
 </head>
 
 <body class="p-3">
@@ -40,7 +42,9 @@
               data-bs-toggle="dropdown" aria-expanded="false">Portfolio</a>
             <ul class="dropdown-menu">
               <li><a class="dropdown-item" href="portfolio.html">Alle projecten</a></li>
-              <li><a class="dropdown-item" href="project.html">Network Scanner</a></li>
+              <li><a class="dropdown-item" href="stemsysteem.html">Stemsysteem</a></li>
+              <li><a class="dropdown-item" href="powershell-ad.html">PowerShell AD</a></li>
+              <li><a class="dropdown-item" href="topdesign-netwerk.html">TopDesign Netwerk</a></li>
             </ul>
           </li>
           <li class="nav-item">
@@ -62,104 +66,118 @@
           <hr>
 
           <article class="col-12 col-sm-6 col-md-4 mb-3">
-            <a href="project.html" class="text-decoration-none">
+            <a href="stemsysteem.html" class="text-decoration-none">
               <div class="project-card">
-                <img src="assets/images/sfeerbeeld2.jpg" class="img-fluid" alt="Network Scanner">
+                <figure>
+                  <img src="assets/images/project-code.jpg" class="img-fluid" alt="Stemsysteem">
+                  <figcaption class="p-1 h6 small">&copy; pexels</figcaption>
+                </figure>
                 <div class="p-3">
-                  <h5>Network Scanner</h5>
-                  <p class="h6 small">Netwerken scannen met Python.</p>
+                  <h5>Stemsysteem</h5>
+                  <p class="h6 small">Elektronisch stemsysteem in Python.</p>
                   <span class="tech-tag">Python</span>
-                  <span class="tech-tag">Linux</span>
+                  <span class="tech-tag">OOP</span>
                 </div>
               </div>
             </a>
           </article>
+
           <article class="col-12 col-sm-6 col-md-4 mb-3">
-            <a href="project.html" class="text-decoration-none">
+            <a href="powershell-ad.html" class="text-decoration-none">
               <div class="project-card">
-                <img src="assets/images/project-code.jpg" class="img-fluid" alt="Portfolio Website">
+                <figure>
+                  <img src="assets/images/project-server.jpg" class="img-fluid" alt="PowerShell AD">
+                  <figcaption class="p-1 h6 small">&copy; pexels</figcaption>
+                </figure>
                 <div class="p-3">
-                  <h5>Portfolio Website</h5>
-                  <p class="h6 small">Portfolio met HTML en Bootstrap.</p>
-                  <span class="tech-tag">HTML</span>
-                  <span class="tech-tag">CSS</span>
+                  <h5>PowerShell AD</h5>
+                  <p class="h6 small">Active Directory automatisering.</p>
+                  <span class="tech-tag">PowerShell</span>
+                  <span class="tech-tag">Windows Server</span>
                 </div>
               </div>
             </a>
           </article>
+
           <article class="col-12 col-sm-6 col-md-4 mb-3">
-            <a href="project.html" class="text-decoration-none">
+            <a href="topdesign-netwerk.html" class="text-decoration-none">
               <div class="project-card">
-                <img src="assets/images/project-security.jpg" class="img-fluid" alt="Firewall Config">
+                <figure>
+                  <img src="assets/images/sfeerbeeld3.jpg" class="img-fluid" alt="TopDesign Netwerk">
+                  <figcaption class="p-1 h6 small">&copy; pexels</figcaption>
+                </figure>
                 <div class="p-3">
-                  <h5>Firewall Config</h5>
-                  <p class="h6 small">Enterprise firewall opzetten.</p>
-                  <span class="tech-tag">Netwerken</span>
-                </div>
-              </div>
-            </a>
-          </article>
-          <article class="col-12 col-sm-6 col-md-4 mb-3">
-            <a href="project.html" class="text-decoration-none">
-              <div class="project-card">
-                <img src="assets/images/project-server.jpg" class="img-fluid" alt="Linux Server">
-                <div class="p-3">
-                  <h5>Linux Server</h5>
-                  <p class="h6 small">Ubuntu Server opzetten.</p>
-                  <span class="tech-tag">Linux</span>
-                  <span class="tech-tag">Bash</span>
-                </div>
-              </div>
-            </a>
-          </article>
-          <article class="col-12 col-sm-6 col-md-4 mb-3">
-            <a href="project.html" class="text-decoration-none">
-              <div class="project-card">
-                <img src="assets/images/sfeerbeeld3.jpg" class="img-fluid" alt="Password Manager">
-                <div class="p-3">
-                  <h5>Password Manager</h5>
-                  <p class="h6 small">Wachtwoordmanager in Python.</p>
-                  <span class="tech-tag">Python</span>
-                </div>
-              </div>
-            </a>
-          </article>
-          <article class="col-12 col-sm-6 col-md-4 mb-3">
-            <a href="project.html" class="text-decoration-none">
-              <div class="project-card">
-                <img src="assets/images/sfeerbeeld1.jpg" class="img-fluid" alt="VLAN Configuratie">
-                <div class="p-3">
-                  <h5>VLAN Configuratie</h5>
-                  <p class="h6 small">VLAN-netwerk opzetten.</p>
+                  <h5>TopDesign Netwerk</h5>
+                  <p class="h6 small">Bedrijfsnetwerk met VLANs.</p>
                   <span class="tech-tag">Cisco</span>
+                  <span class="tech-tag">VLANs</span>
                 </div>
               </div>
             </a>
           </article>
+
+          <article class="col-12 col-sm-6 col-md-4 mb-3">
+            <div class="project-card">
+              <figure>
+                <img src="assets/images/project-security.jpg" class="img-fluid" alt="Binnenkort beschikbaar">
+                <figcaption class="p-1 h6 small">&copy; pexels</figcaption>
+              </figure>
+              <div class="p-3">
+                <h5>Binnenkort beschikbaar</h5>
+                <p class="h6 small">Dit project wordt nog toegevoegd.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="col-12 col-sm-6 col-md-4 mb-3">
+            <div class="project-card">
+              <figure>
+                <img src="assets/images/sfeerbeeld2.jpg" class="img-fluid" alt="Binnenkort beschikbaar">
+                <figcaption class="p-1 h6 small">&copy; pexels</figcaption>
+              </figure>
+              <div class="p-3">
+                <h5>Binnenkort beschikbaar</h5>
+                <p class="h6 small">Dit project wordt nog toegevoegd.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="col-12 col-sm-6 col-md-4 mb-3">
+            <div class="project-card">
+              <figure>
+                <img src="assets/images/sfeerbeeld1.jpg" class="img-fluid" alt="Binnenkort beschikbaar">
+                <figcaption class="p-1 h6 small">&copy; pexels</figcaption>
+              </figure>
+              <div class="p-3">
+                <h5>Binnenkort beschikbaar</h5>
+                <p class="h6 small">Dit project wordt nog toegevoegd.</p>
+              </div>
+            </div>
+          </article>
+
         </section>
       </main>
 
       <aside class="col-md-3 ps-4">
-        <h5 class="text-uppercase fs-6 fw-bolder pt-3 mint">Categorieën</h5>
+        <h5 class="text-uppercase fs-6 fw-bolder pt-3 mint">Categorie&euml;n</h5>
         <ul class="mb-4">
           <li class="mb-1"><a href="#">Alle (6)</a></li>
-          <li class="mb-1"><a href="#">Cybersecurity (2)</a></li>
-          <li class="mb-1"><a href="#">Netwerken (2)</a></li>
-          <li class="mb-1"><a href="#">Webdev (1)</a></li>
-          <li class="mb-1"><a href="#">Linux (1)</a></li>
+          <li class="mb-1"><a href="#">Scripting (2)</a></li>
+          <li class="mb-1"><a href="#">Netwerken (1)</a></li>
+          <li class="mb-1"><a href="#">Binnenkort (3)</a></li>
         </ul>
-        <h5 class="text-uppercase fs-6 fw-bolder mint">Technologieën</h5>
+        <h5 class="text-uppercase fs-6 fw-bolder mint">Technologie&euml;n</h5>
         <span class="tech-tag">Python</span>
-        <span class="tech-tag">HTML</span>
-        <span class="tech-tag">CSS</span>
-        <span class="tech-tag">Linux</span>
+        <span class="tech-tag">PowerShell</span>
         <span class="tech-tag">Cisco</span>
+        <span class="tech-tag">Windows Server</span>
+        <span class="tech-tag">VLANs</span>
       </aside>
     </div>
   </div>
 
   <footer class="container-fluid text-center p-4 mt-4">
-    <p class="fs-5">&copy; 2026 Alexander Williams</p>
+    <p class="h6 small">&copy; <span id="year"></span> Alexander Williams</p>
   </footer>
 </body>
 </html>
