@@ -60,6 +60,7 @@ aside {
     padding: 1.5rem;
 }
 
+
 aside h5 {
     color: #64ffda;
 }
@@ -95,4 +96,7 @@ footer {
 }
 aside p {
     word-break: break-all;
+}
+.nav-link:hover {
+    color: #ffffff;
 }
